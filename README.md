@@ -33,9 +33,24 @@ mlp = keras.models.load_model('mlp.keras')
 cnn = keras.models.load_model('cnn.keras')
 ```
 
-For VGG16 only the weights are saved (the full model with optimizer state is over 100 MB).
-Build the model with the code in `mlp_cnn_vgg16_models.ipynb`, unfreeze block 5 as in the notebook, then:
+For VGG16 only the model weights are saved, without the optimizer state (the full model is over 100 MB).
+Build the same architecture and load the weights:
 
 ```python
-model_fe.load_weights('vgg16_ft.weights.h5')
+import keras as K
+from keras import layers
+from keras.applications.vgg16 import VGG16
+
+base = VGG16(weights=None, include_top=False, input_shape=(32, 32, 3))
+model_vgg = K.Sequential([
+    K.Input(shape=(32, 32, 3)),
+    base,
+    layers.Flatten(),
+    layers.Dense(256, activation='relu'),
+    layers.Dropout(0.3),
+    layers.Dense(1, activation='sigmoid'),
+])
+model_vgg.load_weights('vgg16_ft.weights.h5')
 ```
+
+The input must be prepared as in the notebook (resize to 32×32, 3 channels, `preprocess_input`).
