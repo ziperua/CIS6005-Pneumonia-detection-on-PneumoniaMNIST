@@ -54,3 +54,5 @@ model_vgg.load_weights('vgg16_ft.weights.h5')
 ```
 
 The input must be prepared as in the notebook (resize to 32×32, 3 channels, `preprocess_input`).
+
+Github link: https://github.com/ziperua/CIS6005-Pneumonia-detection-on-PneumoniaMNIST
