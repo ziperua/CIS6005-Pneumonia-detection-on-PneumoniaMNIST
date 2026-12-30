@@ -1,0 +1,9 @@
+keras==3.16.0
+matplotlib==3.11.2
+matplotlib-inline @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_matplotlib-inline_h5ded981_1796205842/work
+medmnist==3.0.2
+numpy @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_numpy_he827f4e_1794816433/work/dist/numpy-2.5.5-cp312-cp312-linux_x86_64.whl#sha256=7c54d8ad1ea4be121b84a41477d7fe4d432572e06565c17ee8ad491171eb61a0
+pandas @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pandas_h91ec553_1796487917/work
+scikit-learn @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_scikit-learn_h91ec553_1796886296/work/dist/scikit_learn-1.10.0-cp312-cp312-linux_x86_64.whl#sha256=240322ea43d24c29765b7506e346f1e83386a2586bd7252561e2324845a71cfe
+seaborn @ file:///home/conda/feedstock_root/build_artifacts/seaborn-split_1733730015268/work
+tensorflow==2.22.0
